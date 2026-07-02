@@ -1,0 +1,9 @@
+segment_id,segment_name,tam_millions,growth_rate,competitive_intensity,our_share_pct,key_competitors
+SEG-01,Enterprise Security,14500,0.19,High,8.2,CrowdStrike|Palo Alto|Darktrace
+SEG-02,Legal Tech,9200,0.14,Medium,12.5,Relativity|Luminance|Kira
+SEG-03,Supply Chain,11800,0.21,Medium,3.1,Blue Yonder|Kinaxis|o9
+SEG-04,Customer Support,18300,0.12,Very High,5.7,Zendesk|Intercom|Ada
+SEG-05,Brand Analytics,4600,0.32,Low,1.9,Brandwatch|Sprinklr|Talkwalker
+SEG-06,FinTech Compliance,7900,0.17,High,6.4,ComplyAdvantage|Featurespace|Feedzai
+SEG-07,Healthcare AI,22100,0.25,Medium,2.3,Tempus|PathAI|Viz.ai
+SEG-08,EdTech,8400,0.28,Low,0.8,Coursera|Duolingo|Khan Academy
